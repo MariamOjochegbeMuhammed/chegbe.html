@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" role="img" aria-label="XYZ.Ltd">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B8921F"/><stop offset="0.5" stop-color="#D4AF37"/><stop offset="1" stop-color="#9c7a14"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8 6) scale(1.1)">
+    <path d="M8 50V30h6v20z" fill="#080808"/>
+    <path d="M17 50V20h6v30z" fill="#080808"/>
+    <path d="M26 50V8l6 3v39z" fill="url(#g)"/>
+    <path d="M35 50V16l5 2v32z" fill="#080808" opacity="0.92"/>
+    <path d="M31 24L52 12l9 12" stroke="url(#g)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+    <path d="M2 52h60" stroke="url(#g)" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="47" y="30" width="9" height="9" fill="url(#g)"/>
+  </g>
+  <text x="92" y="50" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="600" letter-spacing="4" fill="#080808">XYZ<tspan fill="#B8921F">.</tspan>LTD</text>
+  <text x="94" y="68" font-family="Arial, sans-serif" font-size="9" letter-spacing="6" fill="#8a6d12">DESIGN · PLAN · BUILD</text>
+</svg>
